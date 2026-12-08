@@ -12,7 +12,7 @@ url: https://xannaliab.github.io
 # path to location on the domain if necessary e.g. /digital/hjccc
 baseurl: "/lab4-collbuild"
 # location of code, the full url to your github repository
-source-code: https://github.com/CollectionBuilder/collectionbuilder-csv
+source-code: https://github.com/xannaliab/lab4-collbuild
 
 ##########
 # SITE SETTINGS
@@ -34,7 +34,7 @@ author: Annalia Buchanan
 #
 # Set the metadata for your collection (the name of the CSV file in your _data directory that describes the objects in your collection) 
 # Use the filename of your CSV **without** the ".csv" extension! E.g. _data/demo-metadata.csv --> "demo-metadata"
-metadata: demo-metadata.csv
+metadata: libraries
 # page generation settings [optional!]
 # [optional: only used if you need to tweak CB defaults or generate from more than one data file]
 # page_gen:
@@ -50,7 +50,7 @@ metadata: demo-metadata.csv
 #
 # Enter name and link for your organization (replacing the name and links below)
 # These values will be used in attribution and data 
-organization-name: "Center for Digital Inquiry and Learning (CDIL)"
+organization-name: "Annalia Buchanan"
 organization-link: https://cdil.lib.uidaho.edu/
 # Add logo image links if you would like them to appear in banner and footer. Delete or leave blank to remove logos.
 organization-logo-banner: https://www.lib.uidaho.edu/collectionbuilder/cdil-black.png
